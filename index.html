@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mia Silvia Yuliati | Software Developer, Tech Educator & Creator</title>
+  <meta name="description"
+    content="Personal landing page of Mia Silvia Yuliati, a professional software engineer building modern applications, creating deep-dive tech tutorials, and educating developers worldwide.">
+
+  <!-- Tailwind CSS v4 via CDN -->
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body
+  class="bg-[#090a0f] text-gray-200 antialiased selection:bg-brand-purple/30 selection:text-white relative min-h-screen grid-bg">
+
+  <!-- Ambient Glowing Blobs -->
+  <div class="glow-blob bg-brand-purple w-[300px] h-[300px] sm:w-[500px] sm:h-[500px] top-[-10%] left-[-10%]"></div>
+  <div class="glow-blob bg-brand-cyan w-[250px] h-[250px] sm:w-[400px] sm:h-[400px] top-[30%] right-[-10%]"></div>
+  <div class="glow-blob bg-brand-emerald w-[300px] h-[300px] sm:w-[500px] sm:h-[500px] bottom-[10%] left-[-15%]"></div>
+  <div class="glow-blob bg-brand-purple w-[250px] h-[250px] sm:w-[400px] sm:h-[400px] bottom-[-5%] right-[-5%]"></div>
+
+  <!-- Header Section -->
+  <header class="fixed top-0 left-0 right-0 z-50 py-5 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-2 group">
+        <div
+          class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-purple to-brand-cyan flex items-center justify-center font-display font-bold text-white shadow-lg shadow-brand-purple/20 transition-transform duration-300 group-hover:scale-105">
+          MSY
+        </div>
+        <span
+          class="font-display font-bold text-xl tracking-tight bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent group-hover:from-white group-hover:to-brand-cyan transition-all">
+          MISIYU
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav id="desktop-nav" class="hidden md:flex items-center gap-8 text-sm glass-panel py-2 px-6 rounded-full">
+        <a href="#home" class="text-brand-cyan font-semibold transition-colors duration-200">Home</a>
+        <a href="#about" class="text-gray-400 hover:text-white transition-colors duration-200">About</a>
+        <a href="#services" class="text-gray-400 hover:text-white transition-colors duration-200">What I Do</a>
+        <a href="#projects" class="text-gray-400 hover:text-white transition-colors duration-200">Projects</a>
+        <a href="#content" class="text-gray-400 hover:text-white transition-colors duration-200">Content</a>
+        <a href="#stack" class="text-gray-400 hover:text-white transition-colors duration-200">Stack</a>
+      </nav>
+
+      <!-- Action Button -->
+      <div class="hidden md:block">
+        <a href="#contact"
+          class="px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-white/5 border border-white/10 hover:border-brand-cyan/50 hover:bg-brand-cyan/10 transition-all duration-300">
+          Get in Touch
+        </a>
+      </div>
+
+      <!-- Mobile Nav Button -->
+      <button id="mobile-menu-btn"
+        class="md:hidden p-2 rounded-lg border border-white/10 glass-panel hover:bg-white/5 transition-colors focus:outline-none"
+        aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu"
+      class="hidden opacity-0 -translate-y-4 transition-all duration-300 md:hidden absolute top-20 left-6 right-6 p-6 rounded-2xl glass-panel flex flex-col gap-4 text-center shadow-2xl z-40">
+      <a href="#home"
+        class="py-2.5 text-lg border-b border-white/5 text-gray-300 hover:text-brand-cyan transition-colors">Home</a>
+      <a href="#about"
+        class="py-2.5 text-lg border-b border-white/5 text-gray-300 hover:text-brand-cyan transition-colors">About</a>
+      <a href="#services"
+        class="py-2.5 text-lg border-b border-white/5 text-gray-300 hover:text-brand-cyan transition-colors">What I
+        Do</a>
+      <a href="#projects"
+        class="py-2.5 text-lg border-b border-white/5 text-gray-300 hover:text-brand-cyan transition-colors">Projects</a>
+      <a href="#content"
+        class="py-2.5 text-lg border-b border-white/5 text-gray-300 hover:text-brand-cyan transition-colors">Content</a>
+      <a href="#stack"
+        class="py-2.5 text-lg border-b border-white/5 text-gray-300 hover:text-brand-cyan transition-colors">Stack</a>
+      <a href="#contact"
+        class="mt-2 py-3 rounded-xl bg-gradient-to-r from-brand-purple to-brand-cyan font-semibold text-white hover:opacity-90 transition-opacity">
+        Get in Touch
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center justify-center pt-24 pb-16 px-6 relative z-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+      <!-- Intro Info -->
+      <div class="lg:col-span-7 space-y-8 text-center lg:text-left reveal-element">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass-panel border-brand-purple/20 text-brand-purple text-xs font-semibold uppercase tracking-wider bg-brand-purple/5">
+          <span class="w-2 h-2 rounded-full bg-brand-purple animate-pulse"></span> Open for Collaborations
+        </div>
+
+        <h1
+          class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          Hi, I'm Mia Silvia Yuliati. <br class="hidden sm:inline">
+          <span
+            class="bg-gradient-to-r from-brand-purple via-brand-cyan to-brand-emerald bg-clip-text text-transparent text-glow">
+            I'm a <span id="hero-role"></span>
+          </span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-gray-400 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light">
+          I build production-ready fullstack applications, teach thousands of students globally how to write clean code,
+          and create content focused on bridging theory and real-world engineering.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+          <a href="#projects"
+            class="w-full sm:w-auto px-8 py-4 rounded-full font-bold text-dark-bg bg-gradient-to-r from-brand-purple to-brand-cyan hover:opacity-95 shadow-xl shadow-brand-purple/15 text-center transition-all btn-glow relative">
+            Explore My Work
+          </a>
+          <a href="#contact"
+            class="w-full sm:w-auto px-8 py-4 rounded-full font-bold text-white glass-panel border border-white/10 hover:border-white/20 hover:bg-white/5 text-center transition-all">
+            Get in Touch
+          </a>
+        </div>
+
+        <!-- Social Badges Shortcut -->
+        <div class="flex items-center justify-center lg:justify-start gap-6 pt-6 text-gray-400">
+          <span class="text-xs uppercase tracking-wider font-semibold text-gray-500">Find me on:</span>
+          <div class="flex items-center gap-4">
+            <a href="https://github.com" target="_blank" class="hover:text-white transition-colors"
+              aria-label="GitHub Profile">
+              <i data-lucide="github" class="w-5 h-5"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="hover:text-brand-cyan transition-colors"
+              aria-label="LinkedIn Profile">
+              <i data-lucide="linkedin" class="w-5 h-5"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" class="hover:text-red-500 transition-colors"
+              aria-label="YouTube Channel">
+              <i data-lucide="youtube" class="w-5 h-5"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="hover:text-brand-cyan transition-colors"
+              aria-label="Twitter Profile">
+              <i data-lucide="twitter" class="w-5 h-5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Visual Mockup -->
+      <div class="lg:col-span-5 relative flex justify-center reveal-element">
+        <div
+          class="w-full max-w-md aspect-square rounded-3xl glass-panel p-6 shadow-2xl relative animate-float overflow-hidden">
+          <!-- Glass top bar mock -->
+          <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-4">
+            <div class="flex gap-1.5">
+              <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-green-500/80"></span>
+            </div>
+            <span class="text-[10px] uppercase font-mono tracking-widest text-gray-500">terminal.sh</span>
+            <i data-lucide="terminal" class="w-4 h-4 text-gray-500"></i>
+          </div>
+
+          <!-- Developer Monologue / Code -->
+          <div class="font-mono text-xs sm:text-sm text-gray-400 space-y-4">
+            <div>
+              <span class="text-brand-purple">const</span> <span class="text-white">engineer</span> = {
+              <div class="pl-4">
+                name: <span class="text-brand-emerald">"Mia Silvia Yuliati"</span>,<br>
+                focus: [<span class="text-brand-cyan">"Fullstack"</span>, <span class="text-brand-cyan">"Cloud"</span>,
+                <span class="text-brand-cyan">"LMS"</span>],<br>
+                teachingHours: <span class="text-yellow-400">500+</span>,<br>
+                lovesCoffee: <span class="text-brand-purple">true</span>
+              </div>
+              };
+            </div>
+            <div class="border-t border-white/5 pt-4">
+              <span class="text-gray-500">// Outputting metrics...</span>
+              <div class="mt-2 text-brand-emerald flex items-center gap-1.5">
+                <i data-lucide="check-circle" class="w-4 h-4"></i> Compilation successful.
+              </div>
+              <div class="text-brand-cyan flex items-center gap-1.5 mt-1">
+                <i data-lucide="users" class="w-4 h-4"></i> 50k+ students reached.
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic interactive visual widgets -->
+          <div
+            class="absolute bottom-4 right-4 glass-panel border-brand-cyan/20 px-3 py-2 rounded-xl flex items-center gap-2 bg-brand-cyan/5">
+            <div class="w-2.5 h-2.5 rounded-full bg-brand-cyan animate-ping"></div>
+            <span class="text-[10px] font-bold text-brand-cyan uppercase tracking-wider">Live Broadcast</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Metrics Section -->
+  <section id="about" class="py-24 px-6 relative z-10 bg-white/[0.01] border-y border-white/5">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Text details -->
+        <div class="lg:col-span-7 space-y-6 reveal-element">
+          <div class="text-brand-cyan font-bold uppercase tracking-wider text-sm">About Me</div>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white">
+            Teaching the codebase, <br class="hidden sm:inline">
+            building the solutions.
+          </h2>
+          <p class="text-gray-400 leading-relaxed font-light">
+            With over 8 years of professional software engineering experience, I specialize in architecting modern web
+            apps and distributed services. I discovered early in my career that build quality is only half the
+            battle—communicating complex design concepts effectively is the other.
+          </p>
+          <p class="text-gray-400 leading-relaxed font-light">
+            Today, I split my time between full-stack client consultations and building open-source projects, alongside
+            producing highly visual tech tutorials for YouTube and writing in-depth guides for my newsletter.
+          </p>
+        </div>
+
+        <!-- Metrics Grid -->
+        <div class="lg:col-span-5 grid grid-cols-2 gap-4 sm:gap-6 reveal-element">
+          <div class="glass-panel p-6 rounded-2xl text-center hover:border-brand-purple/30 transition-colors group">
+            <div
+              class="text-3xl sm:text-4xl font-display font-extrabold bg-gradient-to-r from-brand-purple to-pink-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+              50K+
+            </div>
+            <div class="text-xs uppercase tracking-widest text-gray-500 mt-2 font-semibold">Students Taught</div>
+          </div>
+
+          <div class="glass-panel p-6 rounded-2xl text-center hover:border-brand-cyan/30 transition-colors group">
+            <div
+              class="text-3xl sm:text-4xl font-display font-extrabold bg-gradient-to-r from-brand-cyan to-blue-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+              8+
+            </div>
+            <div class="text-xs uppercase tracking-widest text-gray-500 mt-2 font-semibold">Years Exp</div>
+          </div>
+
+          <div class="glass-panel p-6 rounded-2xl text-center hover:border-brand-emerald/30 transition-colors group">
+            <div
+              class="text-3xl sm:text-4xl font-display font-extrabold bg-gradient-to-r from-brand-emerald to-teal-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+              100K+
+            </div>
+            <div class="text-xs uppercase tracking-widest text-gray-500 mt-2 font-semibold">Subscribers</div>
+          </div>
+
+          <div class="glass-panel p-6 rounded-2xl text-center hover:border-yellow-500/30 transition-colors group">
+            <div
+              class="text-3xl sm:text-4xl font-display font-extrabold bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+              2M+
+            </div>
+            <div class="text-xs uppercase tracking-widest text-gray-500 mt-2 font-semibold">Views</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Pillars (What I Do) Section -->
+  <section id="services" class="py-24 px-6 relative z-10">
+    <div class="max-w-7xl mx-auto space-y-16">
+      <div class="text-center space-y-4 max-w-2xl mx-auto reveal-element">
+        <div class="text-brand-purple font-bold uppercase tracking-wider text-sm">Services & Focus</div>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white">How I spend my time</h2>
+        <p class="text-gray-400 font-light">I bridge the gap between production-grade software development, professional
+          training, and informative tech content creation.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Pillar 1: Dev -->
+        <div
+          class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-all duration-300 group hover:border-brand-purple/40 reveal-element">
+          <div
+            class="w-12 h-12 rounded-xl bg-brand-purple/10 border border-brand-purple/20 flex items-center justify-center text-brand-purple mb-6 group-hover:bg-brand-purple group-hover:text-white transition-colors duration-300">
+            <i data-lucide="code-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white mb-3">Software Development</h3>
+          <p class="text-gray-400 font-light text-sm leading-relaxed">
+            Architecting robust applications. Focusing on modern frontend stacks (React/Next.js) and backend services
+            (Node.js/Go). Passionate about performance, clean architecture, and type safety.
+          </p>
+        </div>
+
+        <!-- Pillar 2: Edu -->
+        <div
+          class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-all duration-300 group hover:border-brand-cyan/40 reveal-element">
+          <div
+            class="w-12 h-12 rounded-xl bg-brand-cyan/10 border border-brand-cyan/20 flex items-center justify-center text-brand-cyan mb-6 group-hover:bg-brand-cyan group-hover:text-white transition-colors duration-300">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white mb-3">Tech Education</h3>
+          <p class="text-gray-400 font-light text-sm leading-relaxed">
+            Designing comprehensive programming courses and bootcamps. From mentoring engineering teams at startups to
+            writing curated interactive study paths for developers of all stages.
+          </p>
+        </div>
+
+        <!-- Pillar 3: Content -->
+        <div
+          class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-all duration-300 group hover:border-brand-emerald/40 reveal-element">
+          <div
+            class="w-12 h-12 rounded-xl bg-brand-emerald/10 border border-brand-emerald/20 flex items-center justify-center text-brand-emerald mb-6 group-hover:bg-brand-emerald group-hover:text-white transition-colors duration-300">
+            <i data-lucide="video" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white mb-3">Content Creation</h3>
+          <p class="text-gray-400 font-light text-sm leading-relaxed">
+            Producing high-fidelity visual summaries on software design patterns, backend paradigms, and framework deep
+            dives. Reaching thousands of readers and viewers weekly.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="projects" class="py-24 px-6 relative z-10 bg-white/[0.01] border-y border-white/5">
+    <div class="max-w-7xl mx-auto space-y-16">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal-element">
+        <div class="space-y-4">
+          <div class="text-brand-cyan font-bold uppercase tracking-wider text-sm">Portfolio</div>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white">Featured Open Source Projects</h2>
+        </div>
+        <a href="https://github.com" target="_blank"
+          class="inline-flex items-center gap-2 text-sm text-brand-cyan hover:text-white font-semibold transition-colors">
+          View all on GitHub <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Project 1 -->
+        <div
+          class="glass-panel rounded-2xl overflow-hidden hover:border-white/20 transition-all flex flex-col h-full reveal-element">
+          <div class="p-6 flex-grow space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-xs font-mono font-semibold text-brand-purple bg-brand-purple/10 px-2.5 py-1 rounded-md border border-brand-purple/10">Rust
+                / Systems</span>
+              <div class="flex items-center gap-2 text-gray-500">
+                <a href="https://github.com" class="hover:text-white" aria-label="Github Repo"><i data-lucide="github"
+                    class="w-4 h-4"></i></a>
+                <a href="#" class="hover:text-white" aria-label="Demo Link"><i data-lucide="external-link"
+                    class="w-4 h-4"></i></a>
+              </div>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">DevStream CLI</h3>
+            <p class="text-gray-400 font-light text-sm leading-relaxed">
+              A high-performance local tunneling and dev server orchestrator. Configures hot-reloading configurations
+              across multi-service setups with one command.
+            </p>
+          </div>
+          <div class="px-6 py-4 bg-white/2 border-t border-white/5 flex gap-2 flex-wrap">
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">Rust</span>
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">Tokio</span>
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">CLI</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div
+          class="glass-panel rounded-2xl overflow-hidden hover:border-white/20 transition-all flex flex-col h-full reveal-element">
+          <div class="p-6 flex-grow space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-xs font-mono font-semibold text-brand-cyan bg-brand-cyan/10 px-2.5 py-1 rounded-md border border-brand-cyan/10">React
+                / LMS</span>
+              <div class="flex items-center gap-2 text-gray-500">
+                <a href="https://github.com" class="hover:text-white" aria-label="Github Repo"><i data-lucide="github"
+                    class="w-4 h-4"></i></a>
+                <a href="#" class="hover:text-white" aria-label="Demo Link"><i data-lucide="external-link"
+                    class="w-4 h-4"></i></a>
+              </div>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">LearnCode LMS</h3>
+            <p class="text-gray-400 font-light text-sm leading-relaxed">
+              Open-source developer-focused course dashboard with interactive step-by-step programming terminals,
+              student metrics analytics, and quiz triggers.
+            </p>
+          </div>
+          <div class="px-6 py-4 bg-white/2 border-t border-white/5 flex gap-2 flex-wrap">
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">Next.js</span>
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">TypeScript</span>
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div
+          class="glass-panel rounded-2xl overflow-hidden hover:border-white/20 transition-all flex flex-col h-full reveal-element">
+          <div class="p-6 flex-grow space-y-4">
+            <div class="flex justify-between items-start">
+              <span
+                class="text-xs font-mono font-semibold text-brand-emerald bg-brand-emerald/10 px-2.5 py-1 rounded-md border border-brand-emerald/10">SaaS
+                / WebGL</span>
+              <div class="flex items-center gap-2 text-gray-500">
+                <a href="https://github.com" class="hover:text-white" aria-label="Github Repo"><i data-lucide="github"
+                    class="w-4 h-4"></i></a>
+                <a href="#" class="hover:text-white" aria-label="Demo Link"><i data-lucide="external-link"
+                    class="w-4 h-4"></i></a>
+              </div>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">QueryGlow</h3>
+            <p class="text-gray-400 font-light text-sm leading-relaxed">
+              A responsive, web-based visual planner for relational database schemas. Inspects real-time queries, plans
+              optimizations, and compiles visual blueprints.
+            </p>
+          </div>
+          <div class="px-6 py-4 bg-white/2 border-t border-white/5 flex gap-2 flex-wrap">
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">React</span>
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">WebGL</span>
+            <span class="text-xs bg-white/5 text-gray-400 px-2 py-1 rounded">Node.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content Hub Section -->
+  <section id="content" class="py-24 px-6 relative z-10">
+    <div class="max-w-7xl mx-auto space-y-16">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal-element">
+        <div class="space-y-4">
+          <div class="text-brand-purple font-bold uppercase tracking-wider text-sm">Educational Resources</div>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white">Latest Videos & Articles</h2>
+        </div>
+        <!-- Simple navigation indicator -->
+        <span class="text-sm text-gray-400 font-light hidden md:inline">Updated weekly. Subscribe for
+          newsletters.</span>
+      </div>
+
+      <!-- Content cards grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Content 1 (Video) -->
+        <div
+          class="glass-panel rounded-2xl overflow-hidden group hover:border-brand-purple/20 transition-all flex flex-col h-full reveal-element">
+          <!-- Mock Video Thumbnail -->
+          <div
+            class="aspect-video bg-gradient-to-br from-brand-purple/20 to-brand-cyan/20 relative flex items-center justify-center border-b border-white/5 overflow-hidden">
+            <!-- Ambient grid pattern inside thumbnail -->
+            <div class="absolute inset-0 grid-bg opacity-30"></div>
+            <!-- Video UI indicators -->
+            <span
+              class="absolute bottom-2.5 right-2.5 text-[10px] font-mono font-semibold bg-black/80 px-2 py-0.5 rounded text-white z-10">25:12</span>
+            <div
+              class="w-14 h-14 rounded-full bg-white/10 group-hover:bg-brand-purple/20 border border-white/20 group-hover:border-brand-purple/50 group-hover:scale-110 flex items-center justify-center text-white transition-all shadow-xl z-10 backdrop-blur-sm">
+              <i data-lucide="play" class="w-6 h-6 fill-white"></i>
+            </div>
+          </div>
+          <div class="p-6 flex-grow space-y-3">
+            <span class="text-xs font-semibold text-brand-purple uppercase tracking-wider">Video Tutorial</span>
+            <h3 class="font-display text-lg font-bold text-white group-hover:text-brand-purple transition-colors">How to
+              Build a Custom Compiler in 30 Minutes</h3>
+            <p class="text-gray-400 font-light text-sm">
+              An introductory look at lexical analysis, AST parsing, and code generation concepts using Javascript.
+            </p>
+          </div>
+        </div>
+
+        <!-- Content 2 (Article) -->
+        <div
+          class="glass-panel rounded-2xl overflow-hidden group hover:border-brand-cyan/20 transition-all flex flex-col h-full reveal-element">
+          <!-- Mock Article Cover -->
+          <div
+            class="aspect-video bg-gradient-to-br from-brand-cyan/20 to-blue-900/20 relative flex items-center justify-center border-b border-white/5 overflow-hidden">
+            <div class="absolute inset-0 grid-bg opacity-30"></div>
+            <span
+              class="absolute bottom-2.5 right-2.5 text-[10px] font-mono font-semibold bg-black/80 px-2 py-0.5 rounded text-white z-10">8
+              min read</span>
+            <i data-lucide="book-open"
+              class="w-12 h-12 text-brand-cyan opacity-40 group-hover:scale-110 transition-transform duration-300"></i>
+          </div>
+          <div class="p-6 flex-grow space-y-3">
+            <span class="text-xs font-semibold text-brand-cyan uppercase tracking-wider">Tech Article</span>
+            <h3 class="font-display text-lg font-bold text-white group-hover:text-brand-cyan transition-colors">
+              Mastering Database Indexing: A Developer's Guide</h3>
+            <p class="text-gray-400 font-light text-sm">
+              Understand visual query execution trees, B-Trees, and optimization checklists to make Postgres queries
+              fly.
+            </p>
+          </div>
+        </div>
+
+        <!-- Content 3 (Video) -->
+        <div
+          class="glass-panel rounded-2xl overflow-hidden group hover:border-brand-emerald/20 transition-all flex flex-col h-full reveal-element">
+          <!-- Mock Video Thumbnail -->
+          <div
+            class="aspect-video bg-gradient-to-br from-brand-emerald/20 to-teal-900/20 relative flex items-center justify-center border-b border-white/5 overflow-hidden">
+            <div class="absolute inset-0 grid-bg opacity-30"></div>
+            <span
+              class="absolute bottom-2.5 right-2.5 text-[10px] font-mono font-semibold bg-black/80 px-2 py-0.5 rounded text-white z-10">14:40</span>
+            <div
+              class="w-14 h-14 rounded-full bg-white/10 group-hover:bg-brand-emerald/20 border border-white/20 group-hover:border-brand-emerald/50 group-hover:scale-110 flex items-center justify-center text-white transition-all shadow-xl z-10 backdrop-blur-sm">
+              <i data-lucide="play" class="w-6 h-6 fill-white"></i>
+            </div>
+          </div>
+          <div class="p-6 flex-grow space-y-3">
+            <span class="text-xs font-semibold text-brand-emerald uppercase tracking-wider">Video Tutorial</span>
+            <h3 class="font-display text-lg font-bold text-white group-hover:text-brand-emerald transition-colors">Why
+              Tailwind CSS v4 is a Game Changer</h3>
+            <p class="text-gray-400 font-light text-sm">
+              A review of the updated compilation pipeline, native custom properties, configuration directives, and
+              styling perks.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Tech Stack Section -->
+  <section id="stack" class="py-24 px-6 relative z-10 bg-white/[0.01] border-t border-white/5">
+    <div class="max-w-7xl mx-auto space-y-16">
+      <div class="text-center space-y-4 max-w-2xl mx-auto reveal-element">
+        <div class="text-brand-cyan font-bold uppercase tracking-wider text-sm">Tech Stack</div>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white">Technologies I use & teach</h2>
+        <p class="text-gray-400 font-light">My primary engineering toolkit for solving software puzzles and designing
+          student curriculums.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Frontend panel -->
+        <div class="glass-panel p-6 rounded-2xl space-y-6 hover:border-white/10 transition-colors reveal-element">
+          <h3 class="font-display text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="layout" class="w-5 h-5 text-brand-purple"></i> Frontend
+          </h3>
+          <div class="flex flex-wrap gap-2.5">
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-purple/30 px-3 py-1.5 rounded-full hover:bg-brand-purple/5 transition-all">TypeScript</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-purple/30 px-3 py-1.5 rounded-full hover:bg-brand-purple/5 transition-all">React</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-purple/30 px-3 py-1.5 rounded-full hover:bg-brand-purple/5 transition-all">Next.js</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-purple/30 px-3 py-1.5 rounded-full hover:bg-brand-purple/5 transition-all">Tailwind
+              CSS</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-purple/30 px-3 py-1.5 rounded-full hover:bg-brand-purple/5 transition-all">HTML5/CSS3</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-purple/30 px-3 py-1.5 rounded-full hover:bg-brand-purple/5 transition-all">Vite</span>
+          </div>
+        </div>
+
+        <!-- Backend panel -->
+        <div class="glass-panel p-6 rounded-2xl space-y-6 hover:border-white/10 transition-colors reveal-element">
+          <h3 class="font-display text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="server" class="w-5 h-5 text-brand-cyan"></i> Backend & DB
+          </h3>
+          <div class="flex flex-wrap gap-2.5">
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-cyan/30 px-3 py-1.5 rounded-full hover:bg-brand-cyan/5 transition-all">Node.js</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-cyan/30 px-3 py-1.5 rounded-full hover:bg-brand-cyan/5 transition-all">Express</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-cyan/30 px-3 py-1.5 rounded-full hover:bg-brand-cyan/5 transition-all">Rust
+              / Tokio</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-cyan/30 px-3 py-1.5 rounded-full hover:bg-brand-cyan/5 transition-all">PostgreSQL</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-cyan/30 px-3 py-1.5 rounded-full hover:bg-brand-cyan/5 transition-all">MongoDB</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-cyan/30 px-3 py-1.5 rounded-full hover:bg-brand-cyan/5 transition-all">Prisma</span>
+          </div>
+        </div>
+
+        <!-- Tools & DevOps panel -->
+        <div class="glass-panel p-6 rounded-2xl space-y-6 hover:border-white/10 transition-colors reveal-element">
+          <h3 class="font-display text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="cpu" class="w-5 h-5 text-brand-emerald"></i> DevOps & Tools
+          </h3>
+          <div class="flex flex-wrap gap-2.5">
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-emerald/30 px-3 py-1.5 rounded-full hover:bg-brand-emerald/5 transition-all">Docker</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-emerald/30 px-3 py-1.5 rounded-full hover:bg-brand-emerald/5 transition-all">AWS</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-emerald/30 px-3 py-1.5 rounded-full hover:bg-brand-emerald/5 transition-all">Git
+              / GitHub</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-emerald/30 px-3 py-1.5 rounded-full hover:bg-brand-emerald/5 transition-all">CI/CD
+              Actions</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-emerald/30 px-3 py-1.5 rounded-full hover:bg-brand-emerald/5 transition-all">Linux</span>
+            <span
+              class="text-xs bg-white/5 text-gray-300 border border-white/5 hover:border-brand-emerald/30 px-3 py-1.5 rounded-full hover:bg-brand-emerald/5 transition-all">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Connect Section -->
+  <section id="contact" class="py-24 px-6 relative z-10 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <!-- Direct Contacts info -->
+        <div class="lg:col-span-5 space-y-8 reveal-element">
+          <div class="space-y-4">
+            <div class="text-brand-cyan font-bold uppercase tracking-wider text-sm">Let's Connect</div>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white">Have a project or lecture inquiry?
+            </h2>
+            <p class="text-gray-400 font-light leading-relaxed">
+              If you want to collaborate on an open-source project, invite me to teach at a workshop, or inquire about
+              software development consulting, drop me a message.
+            </p>
+          </div>
+
+          <div class="space-y-6">
+            <!-- Email -->
+            <div class="flex items-center gap-4 group">
+              <div
+                class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 group-hover:border-brand-cyan/40 group-hover:text-brand-cyan transition-all">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-gray-500 uppercase tracking-widest font-semibold">Email directly</div>
+                <a href="mailto:alex@rivera.dev"
+                  class="text-white hover:text-brand-cyan transition-colors text-sm font-semibold">alex@rivera.dev</a>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="flex items-center gap-4 group">
+              <div
+                class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-gray-400">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-gray-500 uppercase tracking-widest font-semibold">Based in</div>
+                <span class="text-white text-sm font-semibold">San Francisco, CA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="lg:col-span-7 reveal-element">
+          <div class="glass-panel p-8 rounded-3xl shadow-2xl relative">
+            <form id="contact-form" class="space-y-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Name -->
+                <div class="space-y-2">
+                  <label for="name" class="text-xs uppercase tracking-wider font-semibold text-gray-400">Your
+                    Name</label>
+                  <input type="text" id="name" required
+                    class="form-input w-full p-4 rounded-xl text-white placeholder-gray-600 focus:outline-none"
+                    placeholder="Jane Doe">
+                </div>
+                <!-- Email -->
+                <div class="space-y-2">
+                  <label for="email" class="text-xs uppercase tracking-wider font-semibold text-gray-400">Email
+                    Address</label>
+                  <input type="email" id="email" required
+                    class="form-input w-full p-4 rounded-xl text-white placeholder-gray-600 focus:outline-none"
+                    placeholder="jane@example.com">
+                </div>
+              </div>
+
+              <!-- Subject -->
+              <div class="space-y-2">
+                <label for="subject"
+                  class="text-xs uppercase tracking-wider font-semibold text-gray-400">Subject</label>
+                <input type="text" id="subject" required
+                  class="form-input w-full p-4 rounded-xl text-white placeholder-gray-600 focus:outline-none"
+                  placeholder="Consulting project details">
+              </div>
+
+              <!-- Message -->
+              <div class="space-y-2">
+                <label for="message"
+                  class="text-xs uppercase tracking-wider font-semibold text-gray-400">Message</label>
+                <textarea id="message" rows="5" required
+                  class="form-input w-full p-4 rounded-xl text-white placeholder-gray-600 focus:outline-none"
+                  placeholder="Describe how we can work together..."></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit"
+                class="w-full sm:w-auto px-8 py-4 rounded-full font-bold text-dark-bg bg-gradient-to-r from-brand-purple to-brand-cyan hover:opacity-95 shadow-xl shadow-brand-purple/15 text-center transition-all cursor-pointer">
+                Send Message
+              </button>
+            </form>
+
+            <!-- Dynamic feedback banner -->
+            <div id="form-status" class="hidden"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="py-12 border-t border-white/5 relative z-10 text-center text-sm text-gray-500">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-2">
+        <div
+          class="w-6 h-6 rounded-md bg-gradient-to-br from-brand-purple to-brand-cyan flex items-center justify-center font-display font-bold text-[10px] text-white">
+          AR</div>
+        <span>&copy; 2026 Alex Rivera. All rights reserved.</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#home" class="hover:text-white transition-colors">Home</a>
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+        <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icon Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Client Interactivity JS -->
+  <script src="app.js"></script>
+
+  <!-- Initialize Icons -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+    });
+  </script>
+</body>
+
+</html>
